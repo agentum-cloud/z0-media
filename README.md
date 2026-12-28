@@ -11,7 +11,10 @@ older release keeps its own.
 | `film-light.mp4`, `film-dark.mp4` | the same film, to stop and to wind back |
 | `still-light.webp`, `still-dark.webp` | its first picture, for whoever has motion turned off |
 
-The film is shot on a real application, as `z0 init` makes it, with a real AI (Claude Code). What the AI says is cut where it was longer (`…`), and never rewritten. Waiting is cut.
+In `short/`, five films of about ten seconds, each with its still: `rules` (change a rule while the app runs), `trail` (see who did what, person or AI), `sign-in` (people, AI
+and programs sign in to the same app), `workflow` (a workflow waits for days and survives a restart) and `refusal` (a refusal names its rule: there Lan lets Bob read the rules).
+
+The films are shot on a real application, as `z0 init` makes it, with a real AI (Claude Code). What the AI says is cut where it was longer (`…`), and never rewritten. Waiting is cut.
 The people are made up.
 
 [Apache-2.0](LICENSE), as z0 is.
